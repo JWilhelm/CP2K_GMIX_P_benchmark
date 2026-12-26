@@ -1,0 +1,28 @@
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+#0  0x7f17c4a3fb2f in ???
+#1  0x7f17d4696f3b in __qs_mixing_utils_MOD_mixing_init
+	at <path>
+#2  0x7f17d48eb852 in __qs_scf_MOD_scf_env_do_scf
+	at <path>
+#3  0x7f17d48f9f7d in __qs_scf_MOD_scf
+	at <path>
+#4  0x7f17d42bbdc1 in __qs_energy_MOD_qs_energies
+	at <path>
+#5  0x7f17d34fec4e in __force_env_methods_MOD_force_env_calc_energy_force
+	at <path>
+#6  0x7f17d64d2d5b in cp2k_run
+	at <path>
+#7  0x7f17d64d47c4 in __cp2k_runs_MOD_run_input
+	at <path>
+#8  0x4041c3 in cp2k
+	at <path>
+#9  0x4022ee in main
+	at <path>
+--------------------------------------------------------------------------
+prterun noticed that process rank 0 with PID 3417314 on node <node> exited on
+signal 11 (Segmentation fault).
+--------------------------------------------------------------------------
+exit 139
