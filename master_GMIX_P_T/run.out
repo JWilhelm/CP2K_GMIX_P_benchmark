@@ -18,27 +18,24 @@
  DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
 
 
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-26 21:16:16.320
- ***** ** ***  *** **   PROGRAM STARTED ON                                <node>
- **    ****   ******    PROGRAM STARTED BY                              <user>
- ***** **    ** ** **   PROGRAM PROCESS ID                               3414797
-  **** **  *******  **  PROGRAM STARTED IN <path>
-                                           /80_broyden
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-27 11:29:45.025
+ ***** ** ***  *** **   PROGRAM STARTED ON                              n2login5
+ **    ****   ******    PROGRAM STARTED BY                              user
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3163236
+  **** **  *******  **  PROGRAM STARTED IN /scratch/...
 
  CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   2688309a6d
+ CP2K| source code revision number:                                      9db05bb
  CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
  CP2K|            nblas libwignernj
  CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-26 15:49:03
- CP2K| Program compiled on                                                <node>
+ CP2K| Program compiled at                                   2026-12-27 11:27:51
+ CP2K| Program compiled on                                                      
  CP2K| Program compiled with                                  GCC version 14.3.0
  CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in                              <path>
- CP2K| Program executable     <path>
- CP2K|                        opper_q19/runtime_m0/cp2k.psmp
- CP2K| Data directory path    <path>
- CP2K|                        ment_branch/source/data
+ CP2K| Program compiled in                              /tmp/user_build_7288
+ CP2K| Program executable     /scratch/...
+ CP2K| Data directory path    /scratch/...
  CP2K| Input file name                                                   run.inp
 
  GLOBAL| Force Environment number                                              1
@@ -64,222 +61,18 @@
  GLOBAL| Number of distributed systems (nodes)                                 1
  GLOBAL| Number of threads for this process                                    1
  GLOBAL| This output is from process                                           0
- GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                       512M
- GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name                          AMD EPYC 7763 64-Core Processor
 
  MEMORY| system memory details [Kb]
  MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            526935252     526935252     526935252     526935252
- MEMORY| MemFree             262755052     262755052     262755052     262755052
- MEMORY| Buffers                  1920          1920          1920          1920
- MEMORY| Cached               57037856      57037856      57037856      57037856
- MEMORY| Slab                 32444176      32444176      32444176      32444176
- MEMORY| SReclaimable         27718240      27718240      27718240      27718240
- MEMORY| MemLikelyFree       333398568     333398568     333398568     333398568
-
- GLOBAL| FFT backend in use                                                 FFTW
- GLOBAL| FFTW guru interface                                                   T
-
- *** Fundamental physical constants (SI units) ***
-
- *** Literature: B. J. Mohr and B. N. Taylor,
- ***             CODATA recommended values of the fundamental physical
- ***             constants: 2006, Web Version 5.1
- ***             http://physics.nist.gov/constants
-
- Speed of light in vacuum (c) [m/s]                         2.99792458000000E+08
- Magnetic constant or permeability of vacuum [N/A**2]       1.25663706143592E-06
- Electric constant or permittivity of vacuum [F/m]          8.85418781762039E-12
- Planck constant (h) [J*s]                                  6.62606896000000E-34
- Planck constant (h-bar) [J*s]                              1.05457162825177E-34
- Elementary charge [C]                                      1.60217648700000E-19
- Electron mass [kg]                                         9.10938215000000E-31
- Electron g factor [ ]                                     -2.00231930436220E+00
- Proton mass [kg]                                           1.67262163700000E-27
- Fine-structure constant                                    7.29735253760000E-03
- Rydberg constant [1/m]                                     1.09737315685270E+07
- Avogadro constant [1/mol]                                  6.02214179000000E+23
- Boltzmann constant [J/K]                                   1.38065040000000E-23
- Atomic mass unit (u) [kg]                                  1.66053878200000E-27
- Bohr radius [m]                                            5.29177208590000E-11
-
- *** Conversion factors ***
-
- [u] -> [a.u.]                                              1.82288848426455E+03
- [c] -> [a.u.]                                              1.37035999679000E+02
- [Angstrom] -> [Bohr] = [a.u.]                              1.88972613288564E+00
- [a.u.] = [Bohr] -> [Angstrom]                              5.29177208590000E-01
- [a.u.] -> [s]                                              2.41888432650478E-17
- [a.u.] -> [fs]                                             2.41888432650478E-02
- [a.u.] -> [J]                                              4.35974393937059E-18
- [a.u.] -> [N]                                              8.23872205491840E-08
- [a.u.] -> [K]                                              3.15774647902944E+05
- [a.u.] -> [kJ/mol]                                         2.62549961709828E+03
- [a.u.] -> [kcal/mol]                                       6.27509468713739E+02
- [a.u.] -> [Pa]                                             2.94210107994716E+13
- [a.u.] -> [bar]                                            2.94210107994716E+08
- [a.u.] -> [atm]                                            2.90362800883016E+08
- [a.u.] -> [m/s]                                            2.18769125413964E+06
- [a.u.] -> [Angstrom/fs]                                    2.18769125413964E+01
- [a.u.] -> [eV]                                             2.72113838565563E+01
- [a.u.] -> [Hz]                                             6.57968392072181E+15
- [a.u.] -> [1/cm] (wave numbers)                            2.19474631370540E+05
- [a.u./Bohr**2] -> [1/cm]                                   5.14048714338585E+03
- 
-
- *** WARNING in cell_methods.F:547 :: CELL%CANONICALIZE AUTO keeps the     ***
- *** general input cell orientation. The cell matrix is not a lower        ***
- *** triangle and does not conform to the program convention that A lies   ***
- *** along the X-axis and B is in the XY plane. Set CELL%CANONICALIZE TRUE ***
- *** to explicitly transform the cell and supported cell-dependent input   ***
- *** to the canonical internal frame.                                      ***
-
-
- CELL| Volume [angstrom^3]:                                            36.438747
- CELL| Vector a [angstrom]:       4.177     2.088     2.088   |a| =     5.115759
- CELL| Vector b [angstrom]:       2.088     4.177     2.088   |b| =     5.115759
- CELL| Vector c [angstrom]:       2.088     2.088     4.177   |c| =     5.115759
- CELL| Angle (b,c), alpha [degree]:                                    33.557310
- CELL| Angle (a,c), beta  [degree]:                                    33.557310
- CELL| Angle (a,b), gamma [degree]:                                    33.557310
- CELL| Numerically orthorhombic:                                              NO
- CELL| Periodicity                                                           XYZ
-
- CELL_REF| Volume [angstrom^3]:                                        36.438747
- CELL_REF| Vector a [angstrom     4.177     2.088     2.088   |a| =     5.115759
- CELL_REF| Vector b [angstrom     2.088     4.177     2.088   |b| =     5.115759
- CELL_REF| Vector c [angstrom     2.088     2.088     4.177   |c| =     5.115759
- CELL_REF| Angle (b,c), alpha [degree]:                                33.557310
- CELL_REF| Angle (a,c), beta  [degree]:                                33.557310
- CELL_REF| Angle (a,b), gamma [degree]:                                33.557310
- CELL_REF| Numerically orthorhombic:                                          NO
- CELL_REF| Periodicity                                                       XYZ
-
- GENERATE|  Preliminary Number of Bonds generated:                             0
- GENERATE|  Achieved consistency in connectivity generation.
-
- *** WARNING in cp_control_utils.F:497 :: MULTIPLICITY only sets the start ***
- *** of the SCF with SCF%SMEAR: both spins share one Fermi level and the   ***
- *** magnetic moment is free. Set SCF%SMEAR%FIXED_MAGNETIC_MOMENT to the   ***
- *** magnetic moment n(up) - n(down) to fix the moment, to -1 to keep the  ***
- *** numbers of spin-up and spin-down electrons given by MULTIPLICITY, or  ***
- *** to -100 for a free magnetic moment without this warning.              ***
-
-
- *******************************************************************************
- *******************************************************************************
- **                                                                           **
- **     #####                         ##              ##                      **
- **    ##   ##            ##          ##              ##                      **
- **   ##     ##                       ##            ######                    **
- **   ##     ##  ##   ##  ##   #####  ##  ##   ####   ##    #####    #####    **
- **   ##     ##  ##   ##  ##  ##      ## ##   ##      ##   ##   ##  ##   ##   **
- **   ##  ## ##  ##   ##  ##  ##      ####     ###    ##   ######   ######    **
- **    ##  ###   ##   ##  ##  ##      ## ##      ##   ##   ##       ##        **
- **     #######   #####   ##   #####  ##  ##  ####    ##    #####   ##        **
- **           ##                                                    ##        **
- **                                                                           **
- **                                                ... make the atoms dance   **
- **                                                                           **
- **            Copyright (C) by CP2K developers group (2000-2026)             **
- **                      J. Chem. Phys. 152, 194103 (2020)                    **
- **                                                                           **
- *******************************************************************************
-
- *******************************************************************************
- *   ___                                                                       *
- *  /   \                                                                      *
- * [ABORT]                                                                     *
- *  \___/             Extra MOs (ADDED_MOS) are required for smearing          *
- *    |                                                                        *
- *  O/|                                                                        *
- * /| |                                                                        *
- * / \                                                   qs_environment.F:2520 *
- *******************************************************************************
-
-
- ===== Routine Calling Stack ===== 
-
-            2 qs_init_subsys
-            1 CP2K
- DBCSR| CPU Multiplication driver                                           XSMM (U)
- DBCSR| Multrec recursion limit                                              512 (U)
- DBCSR| Multiplication stack size                                           1000 (D)
- DBCSR| Maximum elements for images                                    UNLIMITED (U)
- DBCSR| Multiplicative factor virtual images                                   1 (U)
- DBCSR| Use multiplication densification                                       T (D)
- DBCSR| Multiplication size stacks                                             3 (U)
- DBCSR| Use memory pool for CPU allocation                                     F (U)
- DBCSR| Number of 3D layers                                               SINGLE (U)
- DBCSR| Use MPI memory allocation                                              F (U)
- DBCSR| Use RMA algorithm                                                      F (U)
- DBCSR| Use Communication thread                                               T (U)
- DBCSR| Communication thread load                                             87 (D)
- DBCSR| MPI: My process id                                                     0
- DBCSR| MPI: Number of processes                                               4
- DBCSR| OMP: Current number of threads                                         1
- DBCSR| OMP: Max number of threads                                             1
- DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
-
-
-  **** **** ******  **  PROGRAM STARTED AT               2026-12-26 21:16:31.657
- ***** ** ***  *** **   PROGRAM STARTED ON                                <node>
- **    ****   ******    PROGRAM STARTED BY                              <user>
- ***** **    ** ** **   PROGRAM PROCESS ID                               3417314
-  **** **  *******  **  PROGRAM STARTED IN <path>
-                                           /80_broyden
-
- CP2K| version string:                 CP2K version 2026.2 (Development Version)
- CP2K| source code revision number:                                   2688309a6d
- CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
- CP2K|            nblas libwignernj
- CP2K| is freely available from                            https://www.cp2k.org/
- CP2K| Program compiled at                                   2026-12-26 15:49:03
- CP2K| Program compiled on                                                <node>
- CP2K| Program compiled with                                  GCC version 14.3.0
- CP2K| Program compiled for                                               x86_64
- CP2K| Program compiled in                              <path>
- CP2K| Program executable     <path>
- CP2K|                        opper_q19/runtime_m0/cp2k.psmp
- CP2K| Data directory path    <path>
- CP2K|                        ment_branch/source/data
- CP2K| Input file name                                                   run.inp
-
- GLOBAL| Force Environment number                                              1
- GLOBAL| Basis set file name                                        BASIS_MOLOPT
- GLOBAL| Potential file name                                      GTH_POTENTIALS
- GLOBAL| MM Potential file name                                     MM_POTENTIAL
- GLOBAL| Coordinate file name                                      __STD_INPUT__
- GLOBAL| Method name                                                        CP2K
- GLOBAL| Project name                                                        NiO
- GLOBAL| Run type                                                         ENERGY
- GLOBAL| FFT library                                                     DEFAULT
- GLOBAL| Diagonalization library                                       ScaLAPACK
- GLOBAL| Cholesky decomposition library                                ScaLAPACK
- GLOBAL| DGEMM library                                                      BLAS
- GLOBAL| Direct generalized diagonalization                            automatic
- GLOBAL| Orthonormality check for eigenvectors                          DISABLED
- GLOBAL| Matrix multiplication library                                 ScaLAPACK
- GLOBAL| All-to-all communication in single precision                          F
- GLOBAL| Grid backend                                                       AUTO
- GLOBAL| Global print level                                               MEDIUM
- GLOBAL| MPI I/O enabled                                                       T
- GLOBAL| Total number of message passing processes                             4
- GLOBAL| Number of distributed systems (nodes)                                 1
- GLOBAL| Number of threads for this process                                    1
- GLOBAL| This output is from process                                           0
- GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                       512M
- GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
-
- MEMORY| system memory details [Kb]
- MEMORY|                        rank 0           min           max       average
- MEMORY| MemTotal            526935252     526935252     526935252     526935252
- MEMORY| MemFree             264026880     264026880     264028896     264028392
- MEMORY| Buffers                  1920          1920          1920          1920
- MEMORY| Cached               57070684      57070684      57070684      57070684
- MEMORY| Slab                 32442712      32442712      32442712      32442712
- MEMORY| SReclaimable         27718256      27718256      27718256      27718256
- MEMORY| MemLikelyFree       334677736     334677736     334679752     334679248
+ MEMORY| MemTotal            527666912     527666912     527666912     527666912
+ MEMORY| MemFree             470042088     470042088     470043600     470042970
+ MEMORY| Buffers                380468        380468        380468        380468
+ MEMORY| Cached               13588972      13588972      13588972      13588972
+ MEMORY| Slab                 13597932      13597932      13597932      13597932
+ MEMORY| SReclaimable          6639208       6639208       6639208       6639208
+ MEMORY| MemLikelyFree       482465728     482465728     482467240     482466610
 
  GLOBAL| FFT backend in use                                                 FFTW
  GLOBAL| FFTW guru interface                                                   T
@@ -1236,18 +1029,18 @@
                           3         2.81889                    -168.347679739779
                           4        0.300879                    -168.639029543130
                           5        0.133614                    -168.643718125190
-                          6        0.642384E-01                -168.645928334380
+                          6        0.642384E-01                -168.645928334381
                           7        0.411618E-01                -168.646613747745
-                          8        0.978516E-02                -168.646711132536
-                          9        0.508781E-01                -168.646571314862
-                         10        0.138948E-01                -168.646700563296
-                         11        0.138660E-01                -168.646700237387
-                         12        0.629414E-02                -168.646712261959
-                         13        0.566241E-02                -168.646713151997
-                         14        0.495313E-02                -168.646714117453
-                         15        0.421991E-02                -168.646714987796
-                         16        0.338228E-02                -168.646715812719
-                         17        0.416465E-02                -168.646716816327
+                          8        0.978516E-02                -168.646711132537
+                          9        0.508781E-01                -168.646571314870
+                         10        0.138948E-01                -168.646700563280
+                         11        0.138660E-01                -168.646700237384
+                         12        0.629414E-02                -168.646712261956
+                         13        0.566241E-02                -168.646713151996
+                         14        0.495313E-02                -168.646714117454
+                         15        0.421991E-02                -168.646714987797
+                         16        0.338228E-02                -168.646715812720
+                         17        0.416465E-02                -168.646716816326
                          18        0.344616E-02                -168.646717043212
                          19        0.330991E-02                -168.646717101846
                          20        0.313342E-02                -168.646717172929
@@ -1257,39 +1050,39 @@
                          24        0.104995E-02                -168.646717732012
                          25        0.102855E-02                -168.646717736906
                          26        0.100245E-02                -168.646717743176
-                         27        0.676034E-03                -168.646717806927
+                         27        0.676032E-03                -168.646717806927
                          28        0.602106E-03                -168.646717861030
-                         29        0.625281E-03                -168.646717860099
+                         29        0.625282E-03                -168.646717860099
                          30        0.624945E-03                -168.646717860052
                          31        0.623853E-03                -168.646717860100
                          32        0.624150E-03                -168.646717860067
-                         33        0.237290E-03                -168.646717879062
+                         33        0.237289E-03                -168.646717879062
                          34        0.180801E-03                -168.646717882280
                          35        0.181452E-03                -168.646717882256
                          36        0.181661E-03                -168.646717882245
                          37        0.181696E-03                -168.646717882243
-                         38        0.180660E-03                -168.646717882285
+                         38        0.180660E-03                -168.646717882286
                          39        0.167278E-03                -168.646717884960
                          40        0.108251E-03                -168.646717886084
-                         41        0.108355E-03                -168.646717886084
+                         41        0.108355E-03                -168.646717886083
                          42        0.108427E-03                -168.646717886083
-                         43        0.108486E-03                -168.646717886083
-                         44        0.108485E-03                -168.646717886083
+                         43        0.108486E-03                -168.646717886082
+                         44        0.108485E-03                -168.646717886082
                          45        0.694677E-04                -168.646717886478
-                         46        0.318666E-04                -168.646717886753
+                         46        0.318666E-04                -168.646717886752
                          47        0.318508E-04                -168.646717886753
-                         48        0.318379E-04                -168.646717886753
+                         48        0.318379E-04                -168.646717886752
                          49        0.318252E-04                -168.646717886753
                          50        0.320703E-04                -168.646717886751
-                         51        0.294577E-04                -168.646717886835
+                         51        0.294577E-04                -168.646717886836
                          52        0.190033E-04                -168.646717886871
                          53        0.190137E-04                -168.646717886870
                          54        0.190189E-04                -168.646717886871
-                         55        0.190233E-04                -168.646717886870
+                         55        0.190233E-04                -168.646717886871
                          56        0.167107E-04                -168.646717886873
-                         57        0.261275E-05                -168.646717886894
+                         57        0.261274E-05                -168.646717886894
                          58        0.274985E-05                -168.646717886895
-                         59        0.285103E-05                -168.646717886895
+                         59        0.285104E-05                -168.646717886895
                          60        0.284365E-05                -168.646717886895
                          61        0.329035E-05                -168.646717886895
                          62        0.187540E-05                -168.646717886895
@@ -1297,16 +1090,16 @@
                          64        0.864702E-06                -168.646717886896
 
  Energy components [Hartree]           Total Energy ::         -168.646717886896
-                                        Band Energy ::          -26.584869533755
-                                     Kinetic Energy ::           97.352254738489
-                                   Potential Energy ::         -265.998972625385
+                                        Band Energy ::          -26.584869533757
+                                     Kinetic Energy ::           97.352254738491
+                                   Potential Energy ::         -265.998972625387
                                       Virial (-V/T) ::            2.732334996656
-                                        Core Energy ::         -299.594939354941
-                                          XC Energy ::          -16.265202508972
-                                     Coulomb Energy ::          147.213423977018
-                       Total Pseudopotential Energy ::         -397.033537901863
-                       Local Pseudopotential Energy ::         -362.696935080135
-                    Nonlocal Pseudopotential Energy ::          -34.336602821728
+                                        Core Energy ::         -299.594939354942
+                                          XC Energy ::          -16.265202508973
+                                     Coulomb Energy ::          147.213423977019
+                       Total Pseudopotential Energy ::         -397.033537901867
+                       Local Pseudopotential Energy ::         -362.696935080138
+                    Nonlocal Pseudopotential Energy ::          -34.336602821729
                                         Confinement ::            0.863438084333
 
  Orbital energies  State     Spin  L     Occupation   Energy[a.u.]    Energy[eV]
@@ -1350,18 +1143,18 @@
                           3         2.81889                    -168.347679739779
                           4        0.300879                    -168.639029543130
                           5        0.133614                    -168.643718125190
-                          6        0.642384E-01                -168.645928334380
+                          6        0.642384E-01                -168.645928334381
                           7        0.411618E-01                -168.646613747745
-                          8        0.978516E-02                -168.646711132536
-                          9        0.508781E-01                -168.646571314862
-                         10        0.138948E-01                -168.646700563296
-                         11        0.138660E-01                -168.646700237387
-                         12        0.629414E-02                -168.646712261959
-                         13        0.566241E-02                -168.646713151997
-                         14        0.495313E-02                -168.646714117453
-                         15        0.421991E-02                -168.646714987796
-                         16        0.338228E-02                -168.646715812719
-                         17        0.416465E-02                -168.646716816327
+                          8        0.978516E-02                -168.646711132537
+                          9        0.508781E-01                -168.646571314870
+                         10        0.138948E-01                -168.646700563280
+                         11        0.138660E-01                -168.646700237384
+                         12        0.629414E-02                -168.646712261956
+                         13        0.566241E-02                -168.646713151996
+                         14        0.495313E-02                -168.646714117454
+                         15        0.421991E-02                -168.646714987797
+                         16        0.338228E-02                -168.646715812720
+                         17        0.416465E-02                -168.646716816326
                          18        0.344616E-02                -168.646717043212
                          19        0.330991E-02                -168.646717101846
                          20        0.313342E-02                -168.646717172929
@@ -1371,39 +1164,39 @@
                          24        0.104995E-02                -168.646717732012
                          25        0.102855E-02                -168.646717736906
                          26        0.100245E-02                -168.646717743176
-                         27        0.676034E-03                -168.646717806927
+                         27        0.676032E-03                -168.646717806927
                          28        0.602106E-03                -168.646717861030
-                         29        0.625281E-03                -168.646717860099
+                         29        0.625282E-03                -168.646717860099
                          30        0.624945E-03                -168.646717860052
                          31        0.623853E-03                -168.646717860100
                          32        0.624150E-03                -168.646717860067
-                         33        0.237290E-03                -168.646717879062
+                         33        0.237289E-03                -168.646717879062
                          34        0.180801E-03                -168.646717882280
                          35        0.181452E-03                -168.646717882256
                          36        0.181661E-03                -168.646717882245
                          37        0.181696E-03                -168.646717882243
-                         38        0.180660E-03                -168.646717882285
+                         38        0.180660E-03                -168.646717882286
                          39        0.167278E-03                -168.646717884960
                          40        0.108251E-03                -168.646717886084
-                         41        0.108355E-03                -168.646717886084
+                         41        0.108355E-03                -168.646717886083
                          42        0.108427E-03                -168.646717886083
-                         43        0.108486E-03                -168.646717886083
-                         44        0.108485E-03                -168.646717886083
+                         43        0.108486E-03                -168.646717886082
+                         44        0.108485E-03                -168.646717886082
                          45        0.694677E-04                -168.646717886478
-                         46        0.318666E-04                -168.646717886753
+                         46        0.318666E-04                -168.646717886752
                          47        0.318508E-04                -168.646717886753
-                         48        0.318379E-04                -168.646717886753
+                         48        0.318379E-04                -168.646717886752
                          49        0.318252E-04                -168.646717886753
                          50        0.320703E-04                -168.646717886751
-                         51        0.294577E-04                -168.646717886835
+                         51        0.294577E-04                -168.646717886836
                          52        0.190033E-04                -168.646717886871
                          53        0.190137E-04                -168.646717886870
                          54        0.190189E-04                -168.646717886871
-                         55        0.190233E-04                -168.646717886870
+                         55        0.190233E-04                -168.646717886871
                          56        0.167107E-04                -168.646717886873
-                         57        0.261275E-05                -168.646717886894
+                         57        0.261274E-05                -168.646717886894
                          58        0.274985E-05                -168.646717886895
-                         59        0.285103E-05                -168.646717886895
+                         59        0.285104E-05                -168.646717886895
                          60        0.284365E-05                -168.646717886895
                          61        0.329035E-05                -168.646717886895
                          62        0.187540E-05                -168.646717886895
@@ -1411,16 +1204,16 @@
                          64        0.864702E-06                -168.646717886896
 
  Energy components [Hartree]           Total Energy ::         -168.646717886896
-                                        Band Energy ::          -26.584869533755
-                                     Kinetic Energy ::           97.352254738489
-                                   Potential Energy ::         -265.998972625385
+                                        Band Energy ::          -26.584869533757
+                                     Kinetic Energy ::           97.352254738491
+                                   Potential Energy ::         -265.998972625387
                                       Virial (-V/T) ::            2.732334996656
-                                        Core Energy ::         -299.594939354941
-                                          XC Energy ::          -16.265202508972
-                                     Coulomb Energy ::          147.213423977018
-                       Total Pseudopotential Energy ::         -397.033537901863
-                       Local Pseudopotential Energy ::         -362.696935080135
-                    Nonlocal Pseudopotential Energy ::          -34.336602821728
+                                        Core Energy ::         -299.594939354942
+                                          XC Energy ::          -16.265202508973
+                                     Coulomb Energy ::          147.213423977019
+                       Total Pseudopotential Energy ::         -397.033537901867
+                       Local Pseudopotential Energy ::         -362.696935080138
+                    Nonlocal Pseudopotential Energy ::          -34.336602821729
                                         Confinement ::            0.863438084333
 
  Orbital energies  State     Spin  L     Occupation   Energy[a.u.]    Energy[eV]
@@ -1464,9 +1257,9 @@
  Energy components [Hartree]           Total Energy ::          -15.655885858066
                                         Band Energy ::           -2.983128125584
                                      Kinetic Energy ::           11.754765134683
-                                   Potential Energy ::          -27.410650992750
+                                   Potential Energy ::          -27.410650992749
                                       Virial (-V/T) ::            2.331875684345
-                                        Core Energy ::          -26.153522949072
+                                        Core Energy ::          -26.153522949071
                                           XC Energy ::           -3.157392363346
                                      Coulomb Energy ::           13.655029454351
                        Total Pseudopotential Energy ::          -37.943026860963
@@ -1513,11 +1306,14 @@
 
   Step     Update method      Time    Convergence         Total energy    Change
   ------------------------------------------------------------------------------
-     1 NoMix/Diag. 0.20E+00    1.1     1.01939284      -371.1701216785 -3.71E+02
-     2 Broy./Diag. 0.20E+00    2.0     0.29593091      -365.2903816841  5.88E+00
-     3 Broy./Diag. 0.20E+00    2.0     0.12390031      -369.0570417598 -3.77E+00
-     4 Broy./Diag. 0.20E+00    1.9     0.03778018      -371.7678934964 -2.71E+00
-     5 Broy./Diag. 0.20E+00    1.9     0.01252635      -370.9045783519  8.63E-01
-     6 Broy./Diag. 0.20E+00    1.9     0.00741056      -370.6400920184  2.64E-01
-     7 Broy./Diag. 0.20E+00    2.0     0.00394890      -370.6751209854 -3.50E-02
-     8 Broy./Diag. 0.20E+00    1.9     0.00289159      -370.6638181151  1.13E-02
+     1 NoMix/Diag. 0.20E+00    2.6     1.01939284      -371.1701216785 -3.71E+02
+     2 Broy./Diag. 0.20E+00    4.7     0.29593091      -365.2903816841  5.88E+00
+     3 Broy./Diag. 0.20E+00    5.2     0.12390031      -369.0570417598 -3.77E+00
+     4 Broy./Diag. 0.20E+00    5.0     0.03778018      -371.7678934964 -2.71E+00
+     5 Broy./Diag. 0.20E+00    4.9     0.01252635      -370.9045783519  8.63E-01
+     6 Broy./Diag. 0.20E+00    5.0     0.00741056      -370.6400920184  2.64E-01
+     7 Broy./Diag. 0.20E+00    5.1     0.00394890      -370.6751209854 -3.50E-02
+     8 Broy./Diag. 0.20E+00    7.2     0.00289159      -370.6638181151  1.13E-02
+     9 Broy./Diag. 0.20E+00    4.0     0.00027492      -370.6548716979  8.95E-03
+  DFT+U ramping: kind 1, U(eff) =   2.000000 eV
+  DFT+U ramping: kind 2, U(eff) =   2.000000 eV
